@@ -9,9 +9,9 @@ Maintain student(user) registration process, authentication, control resource ac
 
 
 #### 1. API endpoint for registering new users
-Create API endpoint for user login ( Use email for login )
-Create API endpoint for listing all users
-Create API endpoint for updating a user
-Create API endpoint for deleting a user
-Create API endpoint to login with email/password
+#### 2. API endpoint for user login (Use email for login)
+#### 3. API endpoint for listing all users
+#### 4. API endpoint for updating a user
+#### 5. API endpoint for deleting a user
+#### 6. API endpoint to login with email/password
 Use JWT for Authentication
