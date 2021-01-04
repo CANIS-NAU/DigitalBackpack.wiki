@@ -27,7 +27,7 @@ Maintain student(user) registration process, authentication, control resource ac
 
 (PUT operation with the following endpoint)
 
-/user/register/$<$int$>$/
+/user/register/&ltint$>$/
 
 Here <int> is the number of the user 
 
