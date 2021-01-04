@@ -1,2 +1,2 @@
 # Server 
-### (Use DigiBackend server instead of Server)
+### Note: Use DigiBackend server instead of Server
