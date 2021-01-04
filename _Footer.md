@@ -9,6 +9,10 @@ Maintain student(user) registration process, authentication, control resource ac
 
 
 #### 1. API endpoint for registering new users
+
+(Post Operation with the following end point)
+/user/register/
+
 #### 2. API endpoint for user login (Use email for login)
 #### 3. API endpoint for listing all users
 #### 4. API endpoint for updating a user
