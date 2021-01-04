@@ -8,22 +8,22 @@ Maintain student(user) registration process, authentication, control resource ac
 ### Features
 
 
-#### 1. API endpoint for registering new users
+#### 1. API endpoint for registering new users:
 
 (POST Operation with the following endpoint)
 
 /user/register/
 
-#### 2. API endpoint for user login (Use email for login)
+#### 2. API endpoint for user login (Use email for login):
 
 
-#### 3. API endpoint for listing all users
+#### 3. API endpoint for listing all users:
 
 (GET Operation with the following endpoint)
 
 /user/register/
 
-#### 4. API endpoint for updating a user
+#### 4. API endpoint for updating a user:
 
 (PUT operation with the following endpoint)
 
@@ -31,7 +31,7 @@ Maintain student(user) registration process, authentication, control resource ac
 
 Here int is the number of the user 
 
-#### 5. API endpoint for deleting a user
+#### 5. API endpoint for deleting a user:
 
 (DELETE operation with the following endpoint)
 
@@ -39,5 +39,9 @@ Here int is the number of the user
 
 Here int is the number of the user 
 
-#### 6. API endpoint to login with email/password
+#### 6. API endpoint to login with email/password:
+
 Use JWT for Authentication
+
+
+#### 7. API endpoint to update password (for user):
