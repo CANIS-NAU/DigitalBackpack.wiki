@@ -27,17 +27,17 @@ Maintain student(user) registration process, authentication, control resource ac
 
 (PUT operation with the following endpoint)
 
-/user/register/&ltint$>$/
+/user/register/int/
 
-Here <int> is the number of the user 
+Here int is the number of the user 
 
 #### 5. API endpoint for deleting a user
 
 (DELETE operation with the following endpoint)
 
-/user/register/<int>/
+/user/register/int/
 
-Here <int> is the number of the user 
+Here int is the number of the user 
 
 #### 6. API endpoint to login with email/password
 Use JWT for Authentication
