@@ -39,9 +39,4 @@ Here int is the number of the user
 
 Here int is the number of the user 
 
-#### 6. API endpoint to login with email/password:
-
-Use JWT for Authentication
-
-
-#### 7. API endpoint to update password (for user):
+#### 6. API endpoint to update password (for user):
