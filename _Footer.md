@@ -29,7 +29,7 @@ Maintain student(user) registration process, authentication, control resource ac
 
 /user/register/int/
 
-Here int is the number of the user 
+Here int is the id of the user 
 
 #### 5. API endpoint for deleting a user:
 
@@ -40,3 +40,7 @@ Here int is the number of the user
 Here int is the number of the user 
 
 #### 6. API endpoint to update password (for user):
+
+/user/changepassword/int/
+
+Here int is the id of the user 
