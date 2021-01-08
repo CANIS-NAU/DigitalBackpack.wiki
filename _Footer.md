@@ -7,7 +7,6 @@ Maintain student(user) registration process, authentication, control resource ac
 
 ### Features
 
-
 #### 1. API endpoint for registering new users:
 
 (POST Operation with the following endpoint)
@@ -16,6 +15,7 @@ Maintain student(user) registration process, authentication, control resource ac
 
 #### 2. API endpoint for user login (Use email for login):
 
+/user/auth/login/
 
 #### 3. API endpoint for listing all users:
 
