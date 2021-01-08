@@ -44,3 +44,8 @@ Here int is the number of the user
 /user/changepassword/int/
 
 Here int is the id of the user 
+
+#### 7. Verify Google Account
+
+
+## Application 2: googleapi
