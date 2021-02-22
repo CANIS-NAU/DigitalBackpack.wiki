@@ -48,4 +48,19 @@ Here int is the id of the user
 #### 7. Verify Google Account
 
 
-## Application 2: googleapi
+## Application 2: classapi
+
+provide google class services
+
+#### 1: API endpoint for google login:
+
+/class/googlelogin/
+
+Before calling this endpoint follow the following procedures:
+
+Create a folder (name: credentials) inside the main directory. 
+
+Then create a folder (name: tokens) inside the credentials folder. 
+
+Save the Google API auth2 credentials as a son file inside the credentials folder in the name of credentials.json. 
+
