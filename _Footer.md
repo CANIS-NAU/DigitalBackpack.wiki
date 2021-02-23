@@ -70,3 +70,8 @@ Save the Google API auth2 credentials as a son file inside the credentials folde
 #### 1: API endpoint for custom search:
 
 /query/customsearch/<str:query>/
+
+#### 2: API endpoint for google search:
+
+/query/googlesearch/<str:query>/
+
