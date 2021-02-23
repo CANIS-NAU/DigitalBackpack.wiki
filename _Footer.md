@@ -65,6 +65,30 @@ Then create a folder (name: tokens) inside the credentials folder.
 Save the Google API auth2 credentials as a son file inside the credentials folder in the name of credentials.json. 
 
 
+#### 2: API endpoint for courses:
+
+/class/courses/
+
+#### 3: API endpoint for assignments:
+
+/class/courseworks/
+
+#### 4: API endpoint for submissions:
+
+/class/submissions/
+
+#### 5: API endpoint for grades:
+
+/class/grades/
+
+#### 6: API endpoint for announcement:
+
+/class/announcements/
+
+#### 7: API endpoint for upload assignment:
+
+/class/upload/
+
 ## Application 3: queryapi
 
 #### 1: API endpoint for custom search:
