@@ -64,3 +64,9 @@ Then create a folder (name: tokens) inside the credentials folder.
 
 Save the Google API auth2 credentials as a son file inside the credentials folder in the name of credentials.json. 
 
+
+## Application 3: queryapi
+
+#### 1: API endpoint for custom search:
+
+/query/customsearch/<str:query>/
