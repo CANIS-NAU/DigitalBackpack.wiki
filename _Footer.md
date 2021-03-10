@@ -45,8 +45,11 @@ Here int is the number of the user
 
 Here int is the id of the user 
 
-#### 7. Verify Google Account
+#### 7. Logout endpoint
 
+POST request to the 
+
+/user/auth/logout/
 
 ## Application 2: classapi
 
